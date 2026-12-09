@@ -1,6 +1,6 @@
 # Cheryl 公 · personal link hub
 
-A full-page personal site for **@ahkongbuys** (lifestyle and streams) and **ahkongcafe** (food and drinks). It replaces Linktree as the link you share.
+A full-page personal site for **ahkongbuys** (lifestyle and streams) and **ahkongcafe** (food and drinks). It replaces Linktree as the link you share.
 
 - `index.html`: the whole site (HTML, CSS and a little JS in one file, no build step)
 - `assets/avatar.jpg`: profile photo, taken from your Linktree picture
